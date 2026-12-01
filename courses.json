@@ -1,0 +1,392 @@
+[
+  {
+    "id": "bundle-1",
+    "title": "Starter Bundle (নমুনা)",
+    "price": 499,
+    "oldPrice": 5000,
+    "pkg": true,
+    "count": 5,
+    "tag": "PACKAGE",
+    "category": "bundle",
+    "by": "Arise Gallery",
+    "colors": [
+      "#1b2fd1",
+      "#5b2bd6"
+    ],
+    "modules": [
+      {
+        "title": "মডিউল ১",
+        "lessons": [
+          {
+            "title": "লেসন ১",
+            "url": ""
+          },
+          {
+            "title": "লেসন ২",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "মডিউল ২",
+        "lessons": [
+          {
+            "title": "লেসন ৩",
+            "url": ""
+          },
+          {
+            "title": "লেসন ৪",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bundle-2",
+    "title": "Pro Bundle (নমুনা)",
+    "price": 799,
+    "oldPrice": 9000,
+    "pkg": true,
+    "count": 9,
+    "tag": "PACKAGE",
+    "category": "bundle",
+    "by": "Arise Gallery",
+    "colors": [
+      "#0f6b5c",
+      "#a46a1f"
+    ],
+    "modules": [
+      {
+        "title": "মডিউল ১",
+        "lessons": [
+          {
+            "title": "লেসন ১",
+            "url": ""
+          },
+          {
+            "title": "লেসন ২",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "মডিউল ২",
+        "lessons": [
+          {
+            "title": "লেসন ৩",
+            "url": ""
+          },
+          {
+            "title": "লেসন ৪",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "woocommerce-ecommerce",
+    "title": "সেরা WooCommerce থিম দিয়ে নিজেই তৈরি করুন প্রফেশনাল ই-কমার্স ওয়েবসাইট",
+    "cov": "WooCommerce দিয়ে ই-কমার্স সাইট বানান",
+    "art": "shop",
+    "price": 99,
+    "oldPrice": 399,
+    "pkg": false,
+    "category": "course",
+    "by": "Arise Gallery",
+    "colors": [
+      "#4b1d95",
+      "#7f54b3"
+    ],
+    "modules": [
+      {
+        "title": "মূল ভিডিও",
+        "lessons": [
+          {
+            "title": "সম্পূর্ণ ভিডিও: WooCommerce থিম দিয়ে ই-কমার্স সাইট তৈরি",
+            "url": "https://drive.google.com/file/d/1yEdzxakCDbvyHz-iJfdlif5VKRGEXKsS/view?usp=drivesdk"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-1",
+    "title": "নমুনা কোর্স ১",
+    "price": 99,
+    "oldPrice": 1490,
+    "pkg": false,
+    "category": "course",
+    "by": "Arise Gallery",
+    "colors": [
+      "#0b3d91",
+      "#1ab0c9"
+    ],
+    "modules": [
+      {
+        "title": "মডিউল ১",
+        "lessons": [
+          {
+            "title": "লেসন ১",
+            "url": ""
+          },
+          {
+            "title": "লেসন ২",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "মডিউল ২",
+        "lessons": [
+          {
+            "title": "লেসন ৩",
+            "url": ""
+          },
+          {
+            "title": "লেসন ৪",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-2",
+    "title": "নমুনা কোর্স ২",
+    "price": 199,
+    "oldPrice": 2000,
+    "pkg": false,
+    "category": "course",
+    "by": "Arise Gallery",
+    "colors": [
+      "#b0215a",
+      "#f59e0b"
+    ],
+    "modules": [
+      {
+        "title": "মডিউল ১",
+        "lessons": [
+          {
+            "title": "লেসন ১",
+            "url": ""
+          },
+          {
+            "title": "লেসন ২",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "মডিউল ২",
+        "lessons": [
+          {
+            "title": "লেসন ৩",
+            "url": ""
+          },
+          {
+            "title": "লেসন ৪",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-3",
+    "title": "নমুনা কোর্স ৩",
+    "price": 299,
+    "oldPrice": 2990,
+    "pkg": false,
+    "category": "course",
+    "by": "Arise Gallery",
+    "colors": [
+      "#5b1fd1",
+      "#e11d48"
+    ],
+    "modules": [
+      {
+        "title": "মডিউল ১",
+        "lessons": [
+          {
+            "title": "লেসন ১",
+            "url": ""
+          },
+          {
+            "title": "লেসন ২",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "মডিউল ২",
+        "lessons": [
+          {
+            "title": "লেসন ৩",
+            "url": ""
+          },
+          {
+            "title": "লেসন ৪",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-4",
+    "title": "নমুনা কোর্স ৪",
+    "price": 399,
+    "oldPrice": 3990,
+    "pkg": false,
+    "category": "course",
+    "by": "Arise Gallery",
+    "colors": [
+      "#0d1b66",
+      "#2e7ef0"
+    ],
+    "modules": [
+      {
+        "title": "মডিউল ১",
+        "lessons": [
+          {
+            "title": "লেসন ১",
+            "url": ""
+          },
+          {
+            "title": "লেসন ২",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "মডিউল ২",
+        "lessons": [
+          {
+            "title": "লেসন ৩",
+            "url": ""
+          },
+          {
+            "title": "লেসন ৪",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-5",
+    "title": "নমুনা কোর্স ৫",
+    "price": 499,
+    "oldPrice": 4990,
+    "pkg": false,
+    "category": "course",
+    "by": "Arise Gallery",
+    "colors": [
+      "#0b2a5e",
+      "#0ea5e9"
+    ],
+    "modules": [
+      {
+        "title": "মডিউল ১",
+        "lessons": [
+          {
+            "title": "লেসন ১",
+            "url": ""
+          },
+          {
+            "title": "লেসন ২",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "মডিউল ২",
+        "lessons": [
+          {
+            "title": "লেসন ৩",
+            "url": ""
+          },
+          {
+            "title": "লেসন ৪",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free-1",
+    "title": "ফ্রি নমুনা কোর্স",
+    "price": 0,
+    "oldPrice": 0,
+    "pkg": false,
+    "category": "free",
+    "by": "Arise Gallery",
+    "colors": [
+      "#111827",
+      "#374151"
+    ],
+    "modules": [
+      {
+        "title": "ফ্রি ইন্ট্রো",
+        "lessons": [
+          {
+            "title": "পরিচিতি",
+            "url": ""
+          },
+          {
+            "title": "কীভাবে শুরু করবেন",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lifetime",
+    "title": "All Course Lifetime Upgrade",
+    "price": 999,
+    "oldPrice": 2999,
+    "pkg": true,
+    "count": 200,
+    "tag": "LIFETIME",
+    "category": "bundle",
+    "by": "Arise Gallery",
+    "colors": [
+      "#2a1070",
+      "#f59e0b"
+    ],
+    "modules": [
+      {
+        "title": "ক্যাটাগরি ১",
+        "lessons": [
+          {
+            "title": "সব কোর্স",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "ক্যাটাগরি ২",
+        "lessons": [
+          {
+            "title": "সব কোর্স",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "title": "ক্যাটাগরি ৩",
+        "lessons": [
+          {
+            "title": "সব কোর্স",
+            "url": ""
+          }
+        ]
+      }
+    ],
+    "grantsAll": true
+  }
+]

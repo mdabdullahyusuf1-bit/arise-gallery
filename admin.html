@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin | Arise Gallery</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.adm{max-width:900px;margin:0 auto;padding:20px 0 60px}
+.adm-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.filters button{border:1.5px solid var(--line);background:var(--surface);color:var(--fg);border-radius:99px;padding:8px 16px;font-weight:600}
+.filters button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;display:grid;gap:10px}
+.pcard .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.pcard .amt{font-family:var(--display);font-size:28px;font-weight:700}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15px}
+.kv dt{color:var(--muted)} .kv dd{margin:0;overflow-wrap:anywhere}
+.kv code{background:var(--brand-soft);color:var(--brand);padding:2px 8px;border-radius:6px;font-weight:700;font-size:15px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.acts input{max-width:320px;flex:1;min-width:160px}
+.btn.ok{background:var(--ok)} .btn.no{background:var(--danger)}
+.tip{background:var(--brand-soft);color:var(--fg);border-radius:12px;padding:12px 14px;font-size:14.5px;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="adm" id="root"><div class="empty">লোড হচ্ছে…</div></div></div>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

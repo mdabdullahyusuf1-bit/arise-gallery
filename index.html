@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arise Gallery</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar">
+    <a class="logo" href="#home" aria-label="Arise Gallery"><img class="lg-l" alt="Arise Gallery" src="logo.svg"><img class="lg-d" alt="" src="logo-dark.svg"></a>
+    <form class="search" id="sf"><input id="q1" type="search" placeholder="কোর্স খুঁজুন" aria-label="Search"></form>
+    <nav class="nav">
+      <a href="#store">Courses</a><a href="#store-bundle">Premium Bundle Pack</a><a href="#store-free">Free Course</a><a href="#vip">Unlimited Access</a>
+      <button class="btn sm" id="loginTop">Login</button>
+    </nav>
+    <button class="icon-btn" id="cartBtn" aria-label="Cart">🛒<span class="badge" id="cartN" hidden>0</span></button>
+    <button class="icon-btn menu" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+  <form class="mobile-search" id="sf2"><input id="q2" type="search" placeholder="কোর্স খুঁজুন" aria-label="Search"></form>
+  <div class="drawer" id="drawer">
+    <a href="#store">Courses</a><a href="#store-bundle">Premium Bundle Pack</a><a href="#store-free">Free Course</a><a href="#vip">Unlimited Access to All Courses</a>
+    <button class="btn block" id="loginMob">Login</button>
+  </div>
+</div></header>
+
+<main id="app"><div class="wrap"><div class="empty">লোড হচ্ছে…</div></div></main>
+<div id="tabs"></div>
+
+<div class="scrim" id="loginScrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="lt">
+  <div class="row"><h3 id="lt">Log in to Arise Gallery</h3><button class="x" data-close aria-label="Close">×</button></div>
+  <div id="loginBody"></div>
+</div></div>
+<div class="scrim" id="cartScrim"><div class="modal" role="dialog" aria-modal="true">
+  <div class="row"><h3>Cart (<span id="cartCount">0</span> Items)</h3><button class="x" data-close aria-label="Close">×</button></div>
+  <div id="cartBody"></div>
+</div></div>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
